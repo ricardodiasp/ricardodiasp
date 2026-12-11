@@ -1,16 +1,10 @@
-# Hi 👋, I'm Ricardo Dias
-## About Me
-- I'm currently studying Computer Science at Universidade Presbiteriana Mackenzie
-- Interested in software development and mobile apps
-- Constantly improving my skills and learning new technologies
-
----
+# Ricardo Dias
 
 ## Tech Stack
 ### Programming Languages
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,python,c,swift" />
+    <img src="https://skillicons.dev/icons?i=java,python,swift" />
   </a>
 </p>
 
