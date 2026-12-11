@@ -1,5 +1,3 @@
-# Ricardo Dias
-
 ## Tech Stack
 ### Programming Languages
 <p>
